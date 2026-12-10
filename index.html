@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work From Home Jobs - India's Online Jobs Community</title>
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Load Google Fonts: Cinzel/Playfair Display for Serif Headlines & Montserrat/Inter for Crisp Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
+  
+  <style>
+    /* Custom Typography & Theme Variables */
+    :root {
+      --bg-outer: #070614;
+      --card-bg-top: #100e2b;
+      --card-bg-bottom: #09081b;
+      --accent-primary: #00f2fe;
+      --accent-secondary: #00c6ff;
+      --accent-teal: #1de9b6;
+      --glow-cyan: rgba(0, 242, 254, 0.55);
+      --glow-soft: rgba(0, 242, 254, 0.25);
+    }
+
+    body {
+      background-color: var(--bg-outer);
+      background-image: 
+        radial-gradient(circle at 50% 0%, rgba(25, 22, 69, 0.45) 0%, transparent 70%),
+        radial-gradient(circle at 50% 100%, rgba(0, 242, 254, 0.06) 0%, transparent 60%);
+      font-family: 'Montserrat', sans-serif;
+      color: #ffffff;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow-x: hidden;
+    }
+
+    /* Serif Display Font for Main Title & Join Now */
+    .font-display-serif {
+      font-family: 'Cinzel', Georgia, serif;
+    }
+
+    /* Card Container with Glowing Electric Cyan Border */
+    .glow-card {
+      background: linear-gradient(180deg, var(--card-bg-top) 0%, var(--card-bg-bottom) 100%);
+      border: 2.5px solid #00e5ff;
+      border-radius: 26px;
+      box-shadow: 
+        0 0 28px rgba(0, 229, 255, 0.35),
+        0 0 65px rgba(0, 198, 255, 0.14),
+        inset 0 0 24px rgba(0, 229, 255, 0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    /* Top White Square Badge */
+    .logo-square {
+      background: #ffffff;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.65), 0 0 20px rgba(0, 242, 254, 0.2);
+      transition: transform 0.3s ease;
+    }
+    .logo-square:hover {
+      transform: scale(1.03);
+    }
+
+    /* Inner Solid Circle inside Badge */
+    .logo-circle {
+      background: linear-gradient(135deg, #24ffea 0%, #00d2ff 100%);
+      color: #050b1a;
+      box-shadow: inset 0 -3px 8px rgba(0, 0, 0, 0.12);
+    }
+
+    /* Glowing Cyan Stars */
+    .glow-star {
+      color: #18ffff;
+      filter: drop-shadow(0 0 8px rgba(24, 255, 255, 0.85));
+      animation: starTwinkle 2.5s infinite alternate ease-in-out;
+    }
+
+    @keyframes starTwinkle {
+      0% { transform: scale(0.95); opacity: 0.85; }
+      100% { transform: scale(1.1); opacity: 1; }
+    }
+
+    /* Subtitle Text Glow */
+    .accent-subtitle {
+      color: #18ffff;
+      text-shadow: 0 0 12px rgba(24, 255, 255, 0.45);
+    }
+
+    /* Female Only Pill Badge */
+    .female-badge {
+      background: linear-gradient(180deg, #5efce8 0%, #00d2ff 50%, #00a8e8 100%);
+      border: 1.5px solid #a7ffeb;
+      color: #04091a;
+      box-shadow: 
+        0 4px 18px rgba(0, 210, 255, 0.4),
+        inset 0 1px 2px rgba(255, 255, 255, 0.75);
+    }
+
+    /* Prominent Telegram CTA Pill Button */
+    .telegram-cta {
+      background: linear-gradient(180deg, #72ffff 0%, #00e5ff 48%, #00b0ff 100%);
+      border: 2px solid #b2ebf2;
+      color: #04091a;
+      box-shadow: 
+        0 0 24px rgba(0, 229, 255, 0.65),
+        0 8px 25px rgba(0, 0, 0, 0.5),
+        inset 0 2px 3px rgba(255, 255, 255, 0.85);
+      animation: pulseGlow 2.4s infinite ease-in-out;
+      transition: all 0.25s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    .telegram-cta:hover {
+      transform: translateY(-2px) scale(1.025);
+      box-shadow: 
+        0 0 36px rgba(0, 242, 254, 0.9),
+        0 12px 30px rgba(0, 0, 0, 0.6),
+        inset 0 2px 4px rgba(255, 255, 255, 0.95);
+    }
+
+    .telegram-cta:active {
+      transform: translateY(1px) scale(0.99);
+    }
+
+    @keyframes pulseGlow {
+      0%, 100% {
+        box-shadow: 
+          0 0 22px rgba(0, 229, 255, 0.55),
+          0 6px 20px rgba(0, 0, 0, 0.5),
+          inset 0 2px 3px rgba(255, 255, 255, 0.8);
+      }
+      50% {
+        box-shadow: 
+          0 0 34px rgba(24, 255, 255, 0.85),
+          0 8px 26px rgba(0, 0, 0, 0.55),
+          inset 0 2px 4px rgba(255, 255, 255, 0.95);
+      }
+    }
+
+    /* Bottom JOIN NOW !! Glow */
+    .join-now-glow {
+      text-shadow: 
+        0 0 14px rgba(255, 255, 255, 0.55),
+        0 0 28px rgba(0, 229, 255, 0.65);
+      transition: transform 0.25s ease, text-shadow 0.25s ease;
+    }
+
+    .join-now-glow:hover {
+      transform: scale(1.04);
+      text-shadow: 
+        0 0 18px rgba(255, 255, 255, 0.85),
+        0 0 38px rgba(0, 242, 254, 0.95);
+    }
+  </style>
+</head>
+<body class="p-4 sm:p-6">
+
+  <!-- Main Centered Card Container -->
+  <main class="glow-card w-full max-w-[440px] px-5 py-7 sm:px-8 sm:py-9 flex flex-col items-center text-center relative">
+    
+    <!-- 1. Top White Square Badge with Solid Accent Circle -->
+    <a href="https://t.me/+-THGQWtsYBFiNDg1" 
+       target="_blank" 
+       rel="noopener noreferrer" 
+       aria-label="Work From Home Jobs Telegram Channel"
+       class="logo-square w-36 h-36 sm:w-40 sm:h-40 p-3 flex items-center justify-center mb-6 cursor-pointer no-underline">
+      <div class="logo-circle w-full h-full rounded-full flex flex-col items-center justify-center px-2 leading-none select-none">
+        <span class="text-[10px] sm:text-[11px] font-extrabold tracking-wider uppercase mb-1">WORK FROM</span>
+        <span class="text-[21px] sm:text-[23px] font-black tracking-tight uppercase leading-[1.05]">HOME</span>
+        <span class="text-[21px] sm:text-[23px] font-black tracking-tight uppercase leading-[1.05]">JOBS</span>
+        <span class="text-[8px] sm:text-[8.5px] font-bold tracking-widest uppercase mt-1.5 opacity-90">ONLINE JOBS</span>
+      </div>
+    </a>
+
+    <!-- 2. Main Headline Flanked by Two Glowing Stars -->
+    <div class="w-full flex items-center justify-between gap-2 px-1 mb-2.5">
+      <!-- Left Star -->
+      <svg class="glow-star w-5 h-5 sm:w-6 sm:h-6 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 1.5l3.09 6.26L22 8.77l-5 4.87 1.18 6.88L12 17.27l-6.18 3.25L7 13.64 2 8.77l6.91-1.01L12 1.5z"/>
+      </svg>
+
+      <!-- Headline Text -->
+      <h1 class="font-display-serif text-[23px] sm:text-[27px] font-extrabold tracking-wide text-white uppercase leading-[1.2] drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)]">
+        WORK FROM HOME<br>JOBS
+      </h1>
+
+      <!-- Right Star -->
+      <svg class="glow-star w-5 h-5 sm:w-6 sm:h-6 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 1.5l3.09 6.26L22 8.77l-5 4.87 1.18 6.88L12 17.27l-6.18 3.25L7 13.64 2 8.77l6.91-1.01L12 1.5z"/>
+      </svg>
+    </div>
+
+    <!-- 3. Subtitle in Accent Color with Rocket Emoji -->
+    <p class="accent-subtitle text-[11.5px] sm:text-[13px] font-extrabold tracking-wider uppercase mb-5 flex items-center justify-center gap-1.5">
+      <span>INDIA'S ONLINE JOBS COMMUNITY</span>
+      <span class="text-sm sm:text-base" role="img" aria-label="Rocket">🚀</span>
+    </p>
+
+    <!-- 4. Pill Badge: ONLY FOR FEMALE -->
+    <div class="female-badge rounded-full px-5 py-2 mb-5 inline-flex items-center justify-center gap-2 shadow-md">
+      <span class="text-sm sm:text-base leading-none" role="img" aria-label="Woman">👩</span>
+      <span class="font-display-serif text-[12px] sm:text-[13.5px] font-black tracking-wider uppercase">
+        ONLY FOR FEMALE
+      </span>
+      <span class="text-sm sm:text-base leading-none" role="img" aria-label="Woman">👩</span>
+    </div>
+
+    <!-- 5. Prominent Telegram CTA Button -->
+    <a href="https://t.me/+-THGQWtsYBFiNDg1"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="telegram-cta w-full rounded-full py-3.5 px-4 sm:px-6 mb-7 flex items-center justify-between gap-2 no-underline cursor-pointer">
+      
+      <!-- Left Circular Telegram Icon -->
+      <span class="w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-[#04091a] text-[#24ffea] flex items-center justify-center shrink-0 shadow-inner">
+        <svg class="w-4 h-4 -ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M21.9 4.6c.3-1.3-.9-2.3-2.1-1.8L2.5 9.6c-1.3.5-1.2 2.3.1 2.7l4.4 1.4 10.2-6.4c.5-.3 1 .3.6.7l-8.3 7.5-.3 4.6c.5 0 .8-.2 1.1-.5l2.2-2.1 4.5 3.3c.8.5 1.9.1 2.1-.9l2.8-15.3z"/>
+        </svg>
+      </span>
+
+      <!-- Button Label -->
+      <span class="font-display-serif text-[14px] sm:text-[16.5px] font-black tracking-wide uppercase text-center leading-tight">
+        JOIN TELEGRAM CHANNEL
+      </span>
+
+      <!-- Right Circular Telegram Icon -->
+      <span class="w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-[#04091a] text-[#24ffea] flex items-center justify-center shrink-0 shadow-inner">
+        <svg class="w-4 h-4 -ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M21.9 4.6c.3-1.3-.9-2.3-2.1-1.8L2.5 9.6c-1.3.5-1.2 2.3.1 2.7l4.4 1.4 10.2-6.4c.5-.3 1 .3.6.7l-8.3 7.5-.3 4.6c.5 0 .8-.2 1.1-.5l2.2-2.1 4.5 3.3c.8.5 1.9.1 2.1-.9l2.8-15.3z"/>
+        </svg>
+      </span>
+    </a>
+
+    <!-- 6. Left-Aligned Feature List -->
+    <ul class="w-full max-w-[330px] flex flex-col gap-3.5 text-left mb-7 px-1">
+      <li class="flex items-center gap-3 text-[12px] sm:text-[13px] font-extrabold tracking-wide text-white uppercase">
+        <span class="text-base sm:text-lg leading-none shrink-0" role="img" aria-label="Check">✅</span>
+        <span>GENUINE &amp; VERIFIED JOBS</span>
+      </li>
+      <li class="flex items-center gap-3 text-[12px] sm:text-[13px] font-extrabold tracking-wide text-white uppercase">
+        <span class="text-base sm:text-lg leading-none shrink-0" role="img" aria-label="Briefcase">💼</span>
+        <span>DAILY NEW JOB UPDATES</span>
+      </li>
+      <li class="flex items-center gap-3 text-[12px] sm:text-[13px] font-extrabold tracking-wide text-white uppercase">
+        <span class="text-base sm:text-lg leading-none shrink-0" role="img" aria-label="Money">💵</span>
+        <span>FLEXIBLE INCOME OPPORTUNITIES</span>
+      </li>
+      <li class="flex items-center gap-3 text-[12px] sm:text-[13px] font-extrabold tracking-wide text-white uppercase">
+        <span class="text-base sm:text-lg leading-none shrink-0" role="img" aria-label="Alarm Clock">⏰</span>
+        <span>PART-TIME / FULL-TIME AVAILABLE</span>
+      </li>
+    </ul>
+
+    <!-- 7. Bottom Bold Serif CTA Text -->
+    <a href="https://t.me/+-THGQWtsYBFiNDg1"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="join-now-glow font-display-serif text-[25px] sm:text-[29px] font-black tracking-wider text-white uppercase no-underline cursor-pointer">
+      JOIN NOW !!
+    </a>
+
+  </main>
+
+</body>
+</html>
